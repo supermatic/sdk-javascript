@@ -1,0 +1,9 @@
+services:
+  node:
+    image: "node:26.13.0-trixie"
+    volumes:
+      - ".:/opt/supermatic"
+      - "node_modules:/opt/supermatic/node_modules"
+    working_dir: "/opt/supermatic"
+volumes:
+  node_modules:
